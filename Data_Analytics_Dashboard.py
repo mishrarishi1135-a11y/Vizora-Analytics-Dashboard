@@ -16,7 +16,7 @@ st.markdown("""
         font-weight: 800;
     }
     .stMetric {
-        background-color: #f0f2f6;
+        background-color: #1E1E2E;
         padding: 15px;
         border-radius: 10px;
         border-left: 5px solid #6C63FF;
